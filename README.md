@@ -3,6 +3,7 @@
 An ESP32-based 12-DOF quadruped spider robot with WiFi control, smooth servo gait generation, and real-time AI object detection using YOLO-World.
 
 The robot combines embedded systems, robotics, computer vision, and wireless communication to create an intelligent mobile platform capable of autonomous perception and controlled movement.
+<img width="1600" height="900" alt="WhatsApp Image 2025-11-26 at 00 02 25_af3d37b6" src="https://github.com/user-attachments/assets/f3ba2808-dd5e-4cfa-b747-aa1a6f0f9bed" />
 
 ---
 
